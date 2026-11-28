@@ -1,0 +1,86 @@
+/* Estils generals de la pàgina: paleta verda i alineació centrada */
+body {
+  background-color: #eef5ee;
+  color: #1e3324;
+  text-align: center;
+}
+
+/* Capçalera en verd fosc amb text blanc per a bon contrast */
+header {
+  background-color: #2d5a3c;
+  color: #ffffff;
+}
+
+/* Menú de navegació horitzontal amb separació entre enllaços */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding-left: 0;
+}
+
+/* Enllaços del menú en blanc */
+nav a {
+  color: #ffffff;
+}
+
+/* Contenidor principal centrat amb amplada màxima i fons blanc */
+main {
+  background-color: #ffffff;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Línia divisòria inferior per separar seccions */
+section {
+  border-bottom: 1px solid #b7d1bc;
+}
+
+/* Es treu la vora esquerra per defecte de les cites */
+blockquote {
+  border-left: none;
+}
+
+/* Llistes del contingut principal*/
+main ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 19px;
+}
+
+/* Separació inferior del títol de la taula */
+caption {
+  margin-bottom: 15px;
+}
+
+/* Unificació de costats i centrat horitzontal de la taula amb marge superior */
+table {
+  border-collapse: collapse;
+  margin: 25px auto 0 auto;
+}
+
+th,
+td {
+  border: 1px solid #8fb397;
+}
+
+/* Mida i marges de les imatges mantenint la proporció original */
+img {
+  margin-top: 40px;
+  margin-left: 0;
+  width: 300px;
+  height: auto;
+}
+
+/* Amplada del vídeo mantenint la proporció original */
+video {
+  width: 350px;
+  height: auto;
+}
+
+/* Peu de pàgina coherent amb la capçalera */
+footer {
+  background-color: #2d5a3c;
+  color: #ffffff;
+}

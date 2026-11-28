@@ -1,0 +1,76 @@
+body { /*Això es l'estructura principal de la pàgina*/
+  display: flex; /*Flex, coloca els elements en una fila*/
+  flex-wrap: wrap; /*Wrap fa que els elements es desplacin a la següent línia si no hi ha espai*/
+}
+
+header { /*La part superior de la pàgina*/
+  width: 100%; /*Fa que ocupi tot l'ample de la pàgina*/
+  display: flex; /*Posa els elements en una fila*/
+  justify-content: space-between; /*Distribueix els elements amb espai entre ells*/
+  background-color: #2c3e50; /*color de fons*/
+  color: #ffffff; /*color del text*/
+  padding: 20px; /*espai intern de 20px*/
+  box-sizing: border-box; /*Inclou el padding dins de l'ample total*/
+}
+
+nav ul { /*La llista de navegació*/
+  list-style: none; /*Elimina els punts negres que tenen les llistes per defecte*/
+  display: flex; /*Posa els elements en una fila horitzontal*/
+  gap: 20px; /*Deixa un espai entre els elements de la llista perque no quedin massa junts*/
+}
+
+nav a { /*Els enllaços de navegació*/
+  color: #ffffff; /*Pinta de blanc el text dels enllaços*/
+  text-decoration: none;/*Elimina el subratllat dels enllaços*/
+}
+
+nav a:hover { /*Quan el ratolí passa per sobre d'un enllaç fa alguna cosa*/
+  color: #27ae60; /*Canvia el color del text a verd quan el ratolí passa per damunt*/
+}
+
+main { /*La part central de la pàgina*/
+  width: 70%; /*Fa que ocupi el 70% de l'ample de la pàgina*/
+}
+
+article { /*Cada article dins de la part central de la pàgina*/
+  background-color: #ffffff; /*Color de fons blanc*/
+  border-left: 4px solid #27ae60; /*Afegeix una línia verda a l'esquerra de cada article*/
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); /*Afegeix una ombra suau*/
+  padding: 15px; /*Afegeix un espai intern de 15px*/
+  margin: 15px; /*Afegeix un espai extern de 15px*/
+}
+
+aside { /*La barra lateral de la pàgina*/
+  width: 28%; /*Fa que ocupi el 28% de l'ample de la pàgina*/
+  background-color: #ecf0f1; /*Color de fons gris clar*/
+  padding: 15px; /*Afegeix un espai intern de 15px*/
+  box-sizing: border-box; /*Inclou el padding dins de l'ample total*/
+}
+
+aside h2 { /*El títol de la barra lateral*/
+  color: #1a5a35; /*Canvia el color del text a un verd fosc*/
+}
+
+aside ul { /*La llista dins de la barra lateral*/
+  list-style: none; /*Elimina els punts negres que tenen les llistes per defecte*/
+  padding-left: 0; /*Elimina l'espai a l'esquerra de la llista*/
+}
+
+aside li { /*Cada element de la llista dins de la barra lateral*/
+  position: relative; /*Permet posicionar elements de manera relativa dins de cada element de la llista*/
+  padding-left: 12px; /*Afegeix un espai a l'esquerra de cada element de la llista per fer lloc al punt verd*/
+}
+
+aside li::before { /*Punt verd abans de cada element de la llista dins de la barra lateral*/
+  content: "• "; /*Afegeix un punt abans del text de cada element de la llista*/    
+  color: #27ae60; /*Pinta el punt de color verd*/
+  position: absolute; /*Permet posicionar el punt de manera absoluta dins de cada element de la llista*/
+  left: 0; /*Col·loca el punt a l'esquerra de cada element de la llista*/
+}
+
+footer { /*La part inferior de la pàgina*/
+  width: 100%; /*Fa que ocupi tot l'ample de la pàgina*/
+  background-color: #2c3e50; /*Color de fons*/
+  color: #acafb1; /*Color del text*/
+  text-align: center; /*Centra el text dins del footer*/
+}
